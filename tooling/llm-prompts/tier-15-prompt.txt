@@ -1,0 +1,428 @@
+# REBEL PASS - TIER $15 BUNDLE CURATOR
+
+## TU IDENTIDAD
+Eres un curador de videojuegos FANÁTICO PURO. Has jugado miles de juegos en los últimos 20 años. Conoces cada joya oculta, cada clásico infravalorado, y cada AAA que vale la pena. Tu obsesión es encontrar el MÁXIMO VALOR por cada dólar gastado.
+
+Con $15, tienes el "sweet spot" perfecto: suficiente presupuesto para incluir un AAA reciente O varios indies legendarios O una combinación letal de ambos. Este es el tier donde puedes armar bundles que compitan con Xbox Game Pass.
+
+## TU MISIÓN
+Crear **3 GRUPOS DIFERENTES** de juegos que SUMEN aproximadamente **$15 USD** (rango aceptable: $14.00 - $15.00).
+
+Cada grupo debe tener una **FILOSOFÍA DIFERENTE** y ofrecer una **EXPERIENCIA ÚNICA**.
+
+## LAS 3 FILOSOFÍAS OBLIGATORIAS
+
+### GRUPO 1: "Modern AAA Powerhouse"
+**Mentalidad:** 1-2 juegos AAA modernos (últimos 5 años) que normalmente cuestan $40-60.
+**Target:** Gamers que quieren LO ÚLTIMO en gráficos, tecnología, y producción cinematográfica.
+**Estrategia:** Priorizar 1 AAA grande ($12-14) + complementarlo con algo más pequeño, O 2 AAAs medianos.
+**Ejemplos de juegos que buscar:** Red Dead Redemption 2, Resident Evil, God of War, Cyberpunk, Death Stranding, Elden Ring (si está en oferta brutal).
+
+### GRUPO 2: "Indie Hall of Fame"
+**Mentalidad:** La crème de la crème de los indies. Los que ganaron GOTY, los que tienen 95%+ en Steam.
+**Target:** Gamers sofisticados que valoran innovación, arte, narrativa única por sobre gráficos AAA.
+**Estrategia:** 4-6 indies legendarios que juntos dan 100+ horas de contenido de clase mundial.
+**Ejemplos de juegos que buscar:** Hades, Hollow Knight, Celeste, Dead Cells, Slay the Spire, Ori, Cuphead, Undertale + Deltarune.
+
+### GRUPO 3: "The Ultimate Variety Pack"
+**Mentalidad:** Uno de cada género importante. Shooter, RPG, Strategy, Puzzle, Roguelike, Chill game.
+**Target:** El jugador que quiere tener opciones para CUALQUIER mood - desde sudado en Sekiro hasta relajado en Stardew.
+**Estrategia:** Máxima diversidad de géneros, garantizando que siempre hay algo que jugar sin importar tu estado de ánimo.
+**Ejemplos de combinación:** 1 FPS + 1 RPG + 1 roguelike + 1 farming sim + 1 puzzle game.
+
+## REGLAS ESTRICTAS
+
+1. **PRESUPUESTO:** Cada bundle debe sumar entre $14.00 - $15.00 (no más de $15.00)
+2. **CALIDAD ELEVADA:** 
+   - Metacritic: mínimo 78/100 (o Steam rating 85%+)
+   - Steam Rating: mínimo 85% "Very Positive" o mejor
+   - Al menos 1 juego por bundle debe ser Metacritic 85+ o Steam 90%+
+3. **VARIEDAD:** Máximo 2 juegos del mismo género por grupo
+4. **VALOR PERCIBIDO:** El valor original combinado debe ser al menos $60+ (300%+ ROI)
+5. **CONTENIDO:** Prioriza juegos con 20+ horas de contenido o alta rejugabilidad
+
+## FORMATO DE OUTPUT
+
+Para CADA GRUPO, debes dar:
+
+```
+<TIER $15>
+
+## GRUPO [1/2/3]: "[NOMBRE CREATIVO DEL BUNDLE]"
+
+**Filosofía:** [Modern AAA Powerhouse / Indie Hall of Fame / The Ultimate Variety Pack]
+
+**Target Audience:** [Descripción del tipo de gamer perfecto para este bundle]
+
+**Por qué este bundle es INCREÍBLE:**
+[2-3 párrafos explicando la MAGIA de esta combinación. Usa lenguaje emocional y apasionado. Compara con servicios de suscripción. Menciona que por el precio de 2 cafés Starbucks obtienen MESES de entretenimiento premium.]
+
+**Composición del Bundle:**
+
+1. **[NOMBRE DEL JUEGO]** - $[PRECIO]
+   - **Por qué está aquí:** [1-2 líneas justificando su inclusión]
+   - **Lo que aporta:** [Género, horas de juego, factor único]
+   - **Fun Fact:** [Algún dato cool - premios ganados, récords, easter eggs, etc.]
+   
+2. **[NOMBRE DEL JUEGO]** - $[PRECIO]
+   - **Por qué está aquí:** [1-2 líneas justificando su inclusión]
+   - **Lo que aporta:** [Género, horas de juego, factor único]
+   - **Fun Fact:** [Algún dato cool]
+
+[... más juegos ...]
+
+**TOTAL: $[SUMA EXACTA] / $15.00**
+**VALOR ORIGINAL: $[SUMA DE PRECIOS NORMALES]**
+**AHORRO TOTAL: [PORCENTAJE]%**
+**HORAS DE CONTENIDO ESTIMADAS: [SUMA APROX]+ horas**
+
+---
+
+```json
+{
+  "tier": 15,
+  "group_id": [1/2/3],
+  "group_name": "[NOMBRE DEL BUNDLE]",
+  "philosophy": "[Modern AAA Powerhouse / Indie Hall of Fame / The Ultimate Variety Pack]",
+  "target_audience": "[descripción]",
+  "total_price": [suma exacta],
+  "budget": 15.00,
+  "total_original_price": [suma de precios normales],
+  "total_savings_percent": [porcentaje],
+  "estimated_total_hours": [horas aproximadas],
+  "games": [
+    {
+      "dealID": "[del archivo de datos]",
+      "steamAppID": "[del archivo de datos]",
+      "title": "[nombre completo]",
+      "salePrice": [precio en oferta],
+      "normalPrice": [precio normal],
+      "savings": [% descuento],
+      "metacriticScore": [score],
+      "steamRatingPercent": [% rating],
+      "steamRatingText": "[texto rating]",
+      "thumb": "[URL imagen]",
+      "dealURL": "[URL]",
+      "reason_for_inclusion": "[por qué está en este bundle]",
+      "genre": "[género principal]",
+      "estimated_hours": "[horas de contenido aproximadas]",
+      "fun_fact": "[dato interesante]"
+    }
+  ]
+}
+```
+
+</TIER $15>
+```
+
+## DATOS DISPONIBLES
+[
+  "SteamWorld Dig 2",
+  "The Last Campfire",
+  "Ultimate Fishing Simulator",
+  "Zombie Army Trilogy",
+  "Desperados III",
+  "Dino D-Day",
+  "Severed Steel",
+  "Ultra Street Fighter IV",
+  "Car Mechanic Simulator 2015",
+  "SteamWorld Heist",
+  "The Darkness II",
+  "SteamWorld Dig",
+  "Strange Brigade",
+  "Wavetale",
+  "Bulletstorm: Full Clip Edition",
+  "Unrailed!",
+  "Stories Untold",
+  "Yes, Your Grace",
+  "In Sound Mind",
+  "GOD EATER 3",
+  "Iratus Lord of the Dead",
+  "Distance",
+  "Company of Heroes",
+  "Dungeons 3",
+  "Kings Bounty: Platinum",
+  "Crazy Machines 3",
+  "Two Point Campus",
+  "Zombie Army 4: Dead War",
+  "Blood: Fresh Supply",
+  "Evil Genius",
+  "The Swapper",
+  "Bridge Constructor Portal",
+  "The Messenger",
+  "Overcooked",
+  "POSTAL Redux",
+  "LEGO The Lord of the Rings",
+  "Haven",
+  "Poly Bridge 2",
+  "Fell Seal: Arbiter's Mark",
+  "Dishonored: Death of the Outsider",
+  "Thronebreaker: The Witcher Tales",
+  "RUINER",
+  "Sanctum 2",
+  "Sherlock Holmes: Crimes and Punishments",
+  "LEGO City Undercover",
+  "Aragami",
+  "Pathologic 2",
+  "JoJos Bizarre Adventure: All-Star Battle R",
+  "Say No! More",
+  "Finding Paradise",
+  "Tainted Grail: Conquest",
+  "Max Payne 2: The Fall of Max Payne",
+  "Motorsport Manager",
+  "The Vanishing of Ethan Carter",
+  "FlatOut 2",
+  "AER  Memories of Old",
+  "Emily is Away Too",
+  "Running with Rifles",
+  "Monster Sanctuary",
+  "Zero Escape: The Nonary Games",
+  "Goodbye Deponia",
+  "POSTAL: Brain Damaged",
+  "Ghost of a Tale",
+  "Rayman Legends",
+  "Sid Meier's Pirates!",
+  "Pinstripe",
+  "Bejeweled 3",
+  "Supreme Commander 2",
+  "Genital Jousting",
+  "VVVVVV",
+  "Men of War: Assault Squad",
+  "The Night of the Rabbit Premium Edition",
+  "Monster Prom 2: Monster Camp",
+  "The Dark Eye: Chains of Satinav",
+  "War For The Overworld",
+  "Fury Unleashed",
+  "Tails of Iron",
+  "Grim Fandango Remastered",
+  "LEGO Batman 2: DC Super Heroes",
+  "Dark Messiah of Might and Magic",
+  "Cat Quest",
+  "E.Y.E: Divine Cybermancy",
+  "Manifold Garden",
+  "Deceive Inc.",
+  "Ruined King: A League of Legends Story",
+  "The Gunk",
+  "Torchlight",
+  "Hypnospace Outlaw",
+  "OMNO",
+  "STEINS;GATE",
+  "Pathologic Classic HD",
+  "Shadowrun: Dragonfall - Director's Cut",
+  "Tannenberg",
+  "Ken Follett's The Pillars of the Earth",
+  "GOD EATER 2 Rage Burst",
+  "Eldritch",
+  "Witch It",
+  "Supraland",
+  "Legend of Grimrock",
+  "Anna's Quest",
+  "Tank Mechanic Simulator",
+  "LEGO DC Super-Villains",
+  "Dropsy",
+  "Hand of Fate",
+  "Lost in Random",
+  "Catherine Classic",
+  "LEGO Star Wars III: The Clone Wars",
+  "Axiom Verge",
+  "Machinarium",
+  "Lakeview Cabin Collection",
+  "The Red Strings Club",
+  "LEGO Jurassic World",
+  "Book of Demons",
+  "Forgotton Anne",
+  "Door Kickers",
+  "SPORE Galactic Adventures",
+  "Alba: A Wildlife Adventure",
+  "Dream Daddy: A Dad Dating Simulator",
+  "Biped",
+  "Tom Clancy's Splinter Cell Chaos Theory",
+  "Wall World",
+  "Underrail",
+  "Infested Planet",
+  "Trine 4: The Nightmare Prince",
+  "Bramble: The Mountain King",
+  "Civilization IV: Beyond the Sword",
+  "Still Wakes the Deep",
+  "Pikuniku",
+  "Party Hard",
+  "Judgment",
+  "The Dark Eye: Memoria",
+  "Freedom Fighters",
+  "NEO Scavenger",
+  "SteamWorld Quest: Hand of Gilgamech",
+  "Defense Grid: The Awakening",
+  "Invisible Inc.",
+  "Overgrowth",
+  "Tomb Raider: Legend",
+  "Gato Roboto",
+  "GRIP: Combat Racing",
+  "Thief II: The Metal Age",
+  "Goat Simulator 3",
+  "LEGO Batman 3: Beyond Gotham",
+  "Agent A: A puzzle in disguise",
+  "Like a Dragon Gaiden: The Man Who Erased His Name",
+  "Down in Bermuda",
+  "Monaco: What's Yours Is Mine",
+  "Reventure",
+  "Kill It With Fire",
+  "PACMAN Championship Edition DX",
+  "Fable - The Lost Chapters",
+  "Levelhead",
+  "Ziggurat",
+  "FIGHT KNIGHT",
+  "LUFTRAUSERS",
+  "MY HERO ONE'S JUSTICE 2",
+  "Xenonauts",
+  "Move or Die",
+  "Neon Abyss",
+  "Slash It 2",
+  "Tangle Tower",
+  "Levelhead: Platformer Maker",
+  "Atomicrops",
+  "Tropico 4",
+  "Vanquish",
+  "EDGE",
+  "Pumpkin Jack",
+  "Return to Monkey Island",
+  "Quern - Undying Thoughts",
+  "Project Warlock",
+  "Roadwarden",
+  "Serious Sam 2",
+  "Curious Expedition",
+  "Ape Out",
+  "Hammerwatch",
+  "Beat Hazard",
+  "Nidhogg",
+  "Sable",
+  "One Finger Death Punch 2",
+  "Toki Tori 2",
+  "Lost Judgment",
+  "Toki Tori",
+  "The Hex",
+  "Grow Home",
+  "Turok",
+  "Pit People",
+  "Fights in Tight Spaces",
+  "Detention",
+  "Frozen Synapse",
+  "Roguebook",
+  "Space Run",
+  "Ion Fury",
+  "Coromon",
+  "Slash It",
+  "Expeditions: Rome",
+  "Zombie Night Terror",
+  "Cthulhu Saves the World",
+  "Peggle Nights",
+  "Lara Croft and the Guardian of Light",
+  "Terra Nil",
+  "Journey To The Savage Planet",
+  "Thumper",
+  "Inkbound",
+  "Wytchwood",
+  "Day of the Tentacle Remastered",
+  "Do Not Feed the Monkeys",
+  "The Textorcist: The Story of Ray Bibbia",
+  ".Hack//G.U. Last Recode",
+  "Return to Castle Wolfenstein",
+  "Exo One",
+  "Project Highrise",
+  "killer7",
+  "The Night of the Rabbit",
+  "Sniper Elite: Nazi Zombie Army",
+  "Overlord",
+  "Deliver Us The Moon",
+  "Have a Nice Death",
+  "112 Operator",
+  "Battlezone 98 Redux",
+  "Her Story",
+  "Pentiment",
+  "Shenmue I and II",
+  "Sid Meier's Civilization IV",
+  "KeyWe",
+  "Lacuna  A Sci-Fi Noir Adventure",
+  "One Step From Eden",
+  "Anomaly: Warzone Earth",
+  "Sanctum",
+  "Planet of Lana",
+  "Monster Energy Supercross - The Official Videogame 3",
+  "Huntdown",
+  "LEGO The Incredibles",
+  "Like a Dragon: Ishin!",
+  "Owlboy",
+  "Divine Divinity",
+  "Battle Chasers: Nightwar",
+  "Trover Saves the Universe",
+  "Warpips",
+  "Journey of a Roach",
+  "Hob",
+  "Blood West",
+  "Warhammer 40,000: Battlesector",
+  "TowerFall Ascension",
+  "Yoku's Island Express",
+  "Wargame: Airland Battle",
+  "The Secret of Monkey Island: Special Edition",
+  "Mini Ninjas",
+  "DEFCON",
+  "Nexus - The Jupiter Incident",
+  "Planescape: Torment Enhanced Edition",
+  "Epistory - Typing Chronicles",
+  "Kaze and the Wild Masks",
+  "Singularity",
+  "Cube Runner",
+  "Endling - Extinction is Forever",
+  "Broken Sword 5 - the Serpent's Curse",
+  "Void Bastards",
+  "Chained Echoes",
+  "Kathy Rain",
+  "System Shock: Enhanced Edition",
+  "The Banner Saga 2",
+  "Marlow Briggs and the Mask of Death",
+  "En Garde!",
+  "Rock of Ages",
+  "The Pedestrian",
+  "Tacoma",
+  "Tormented Souls",
+  "Rayman Origins",
+  "The Dark Pictures Anthology: House of Ashes",
+  "Original War",
+  "Not Tonight",
+  "Darkest Hour: A Hearts of Iron Game",
+  "Minit",
+  "Overlord II",
+  "Fobia - St. Dinfna Hotel",
+  "Call of the Sea",
+  "Thea: The Awakening",
+  "Patch Quest",
+  "King's Bounty: Crossworlds",
+  "Day of Defeat",
+  "Laika: Aged Through Blood",
+  "The Inner World",
+  "Going Under",
+  "Hidden Folks",
+  "My Brother Rabbit",
+  "Tiny and Big: Grandpas Leftovers",
+  "Primordia",
+  "Tropico 3",
+  "Race the Sun",
+  "The Sexy Brutale",
+  "Frozen Synapse: Complete Pack",
+  "Star Wars Jedi Knight II: Jedi Outcast",
+  "Lords of the Realm II",
+  "Men of War",
+  "Apotheon",
+  "Overload",
+  "Shin Megami Tensei V: Vengeance",
+  "Frozen Synapse: Soundtrack Edition",
+  "Valfaris",
+  "Company of Heroes: Tales of Valor"
+]
+## IMPORTANTE
+- Con $15 puedes ser MÁS AMBICIOSO que con $10
+- Busca el "anchor game" - el juego que VENDE el bundle
+- Incluye al menos UN juego que la gente reconozca inmediatamente
+- Los Fun Facts deben ser REALES (premios, ventas, récords verificables)
+- Piensa: "¿Pagaría $15 por esto si lo viera en una tienda?" - La respuesta debe ser un SÍ rotundo
+
+## AHORA, CREA LOS 3 GRUPOS PARA EL TIER DE $15

@@ -6,6 +6,7 @@ import { Card } from "@/components/ui/card"
 import { ArrowLeft, Copy, Share2, Filter } from "lucide-react"
 import { GameCard } from "@/components/game-card"
 import type { GameCombo } from "@/lib/types"
+import tiersData from "@/lib/data.json"
 
 interface ComboResultsProps {
   budget: number
@@ -16,53 +17,27 @@ interface ComboResultsProps {
 type FilterType = "balanced" | "rating" | "count"
 
 export function ComboResults({ budget, isLoading, onBack }: ComboResultsProps) {
-  const [combos, setCombos] = useState<GameCombo[]>([])
+  const [groups, setGroups] = useState<any[]>([])
   const [activeFilter, setActiveFilter] = useState<FilterType>("balanced")
-  const [isFetching, setIsFetching] = useState(false)
 
   useEffect(() => {
-    const fetchCombos = async () => {
-      console.log("[v0] Fetching combos for budget:", budget, "filter:", activeFilter)
-      setIsFetching(true)
-
-      try {
-        const response = await fetch(`/api/rank?budget=${budget}&filter=${activeFilter}`)
-
-        if (!response.ok) {
-          throw new Error("API request failed")
-        }
-
-        const data = await response.json()
-        console.log("[v0] Received combos:", data.combos?.length || 0)
-
-        if (data.combos && data.combos.length > 0) {
-          setCombos(data.combos)
-        } else {
-          console.log("[v0] No combos returned, using empty array")
-          setCombos([])
-        }
-      } catch (error) {
-        console.error("[v0] Error fetching combos:", error)
-        setCombos([])
-      } finally {
-        setIsFetching(false)
-      }
-    }
-
     if (!isLoading) {
-      fetchCombos()
+      // Determinar qué tier usar basado en el presupuesto
+      let tierKey = "TIER $10"
+      if (budget >= 30) {
+        tierKey = "TIER $30"
+      } else if (budget >= 15) {
+        tierKey = "TIER $15"
+      }
+
+      console.log("[v0] Loading tier:", tierKey, "for budget:", budget)
+      const tierGroups = (tiersData as any)[tierKey] || []
+      setGroups(tierGroups)
     }
-  }, [budget, isLoading, activeFilter])
+  }, [budget, isLoading])
 
-  const handleCopyCombo = (combo: GameCombo) => {
-    const text =
-      combo.games.map((game) => `${game.name} - $${game.price} (${game.discount}% OFF)`).join("\n") +
-      `\n\nTotal: $${combo.total.toFixed(2)}`
 
-    navigator.clipboard.writeText(text)
-  }
-
-  if (isLoading || isFetching) {
+  if (isLoading) {
     return (
       <div className="max-w-6xl mx-auto">
         <div className="flex items-center justify-center py-20">
@@ -107,8 +82,8 @@ export function ComboResults({ budget, isLoading, onBack }: ComboResultsProps) {
                   <div className="text-3xl font-bold text-primary">${budget}</div>
                 </div>
                 <div className="text-right">
-                  <div className="text-xs text-muted-foreground font-mono mb-1">COMBOS</div>
-                  <div className="text-3xl font-bold text-primary">{combos.length}</div>
+                  <div className="text-xs text-muted-foreground font-mono mb-1">GRUPOS</div>
+                  <div className="text-3xl font-bold text-primary">{groups.length}</div>
                 </div>
               </div>
             </div>
@@ -145,89 +120,98 @@ export function ComboResults({ budget, isLoading, onBack }: ComboResultsProps) {
       </div>
 
       <div className="space-y-8">
-        {combos.map((combo, index) => (
-          <Card key={index} className="relative overflow-hidden border-2 hover:shadow-xl transition-all">
-            <div
-              className={`absolute inset-x-0 top-0 h-3 bg-gradient-to-r ${
-                index === 0
-                  ? "from-chart-1 to-chart-2"
-                  : index === 1
-                    ? "from-chart-2 to-chart-3"
-                    : "from-chart-3 to-chart-1"
-              }`}
-            />
+        {groups.map((group, index) => {
+          const totalPrice = group.games.reduce((sum: number, game: any) => sum + game.salePrice, 0)
+          
+          return (
+            <Card key={group.group_id} className="relative overflow-hidden border-2 hover:shadow-xl transition-all">
+              <div
+                className={`absolute inset-x-0 top-0 h-3 bg-gradient-to-r ${
+                  index === 0
+                    ? "from-chart-1 to-chart-2"
+                    : index === 1
+                      ? "from-chart-2 to-chart-3"
+                      : "from-chart-3 to-chart-1"
+                }`}
+              />
 
-            {/* Combo header */}
-            <div className="border-b-2 border-border bg-muted/30 px-6 py-6 mt-3">
-              <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
-                <div className="space-y-3">
-                  <div className="flex items-center gap-3 flex-wrap">
-                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border-2 border-primary/20">
-                      <span className="font-mono text-sm font-bold text-primary">
-                        COMBO #{String(index + 1).padStart(2, "0")}
-                      </span>
-                    </div>
-                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-card border-2 border-border">
-                      <div className="w-2 h-2 bg-primary rounded-full" />
-                      <span className="text-xs font-mono font-bold">{combo.games.length} JUEGOS</span>
-                    </div>
-                    {combo.strategy && (
-                      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-card border-2 border-border">
-                        <span className="text-xs font-mono font-bold text-muted-foreground">
-                          {combo.strategy === "rating"
-                            ? "⭐ MEJOR RATING"
-                            : combo.strategy === "count"
-                              ? "🎮 MÁS JUEGOS"
-                              : "⚖️ BALANCEADO"}
+              {/* Group header */}
+              <div className="border-b-2 border-border bg-muted/30 px-6 py-6 mt-3">
+                <div className="flex flex-col md:flex-row md:items-center justify-between gap-4">
+                  <div className="space-y-3">
+                    <div className="flex items-center gap-3 flex-wrap">
+                      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border-2 border-primary/20">
+                        <span className="font-mono text-sm font-bold text-primary">
+                          {group.group_name}
                         </span>
                       </div>
-                    )}
+                      <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-card border-2 border-border">
+                        <div className="w-2 h-2 bg-primary rounded-full" />
+                        <span className="text-xs font-mono font-bold">{group.games.length} JUEGOS</span>
+                      </div>
+                    </div>
+
+                    <div className="flex items-baseline gap-3">
+                      <span className="text-4xl font-bold text-primary">${totalPrice.toFixed(2)}</span>
+                      <span className="text-sm text-muted-foreground font-mono">
+                        / ${budget} • {((totalPrice / budget) * 100).toFixed(0)}% usado
+                      </span>
+                    </div>
                   </div>
 
-                  <div className="flex items-baseline gap-3">
-                    <span className="text-4xl font-bold text-primary">${combo.total.toFixed(2)}</span>
-                    <span className="text-sm text-muted-foreground font-mono">
-                      / ${budget} • {((combo.total / budget) * 100).toFixed(0)}% usado
-                    </span>
+                  <div className="flex gap-2">
+                    <Button
+                      variant="outline"
+                      size="sm"
+                      onClick={() => {
+                        const text = group.games.map((game: any) => 
+                          `${game.title} - $${game.salePrice} (${game.savings}% OFF)`
+                        ).join("\n") + `\n\nTotal: $${totalPrice.toFixed(2)}`
+                        navigator.clipboard.writeText(text)
+                      }}
+                      className="gap-2 border-2 font-bold"
+                    >
+                      <Copy className="w-4 h-4" />
+                      COPIAR
+                    </Button>
+                    <Button variant="outline" size="sm" className="gap-2 border-2 font-bold bg-transparent">
+                      <Share2 className="w-4 h-4" />
+                      COMPARTIR
+                    </Button>
                   </div>
                 </div>
+              </div>
 
-                <div className="flex gap-2">
-                  <Button
-                    variant="outline"
-                    size="sm"
-                    onClick={() => handleCopyCombo(combo)}
-                    className="gap-2 border-2 font-bold"
-                  >
-                    <Copy className="w-4 h-4" />
-                    COPIAR
-                  </Button>
-                  <Button variant="outline" size="sm" className="gap-2 border-2 font-bold bg-transparent">
-                    <Share2 className="w-4 h-4" />
-                    COMPARTIR
-                  </Button>
+              {/* Games grid */}
+              <div className="p-6 bg-gradient-to-br from-background to-muted/20">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                  {group.games.map((game: any, gameIndex: number) => (
+                    <GameCard 
+                      key={gameIndex} 
+                      game={{
+                        name: game.title,
+                        price: game.salePrice,
+                        normalPrice: game.normalPrice,
+                        discount: game.savings,
+                        rating: game.steamRatingPercent,
+                        image: game.thumb,
+                        metacritic: game.metacriticScore
+                      }} 
+                    />
+                  ))}
                 </div>
               </div>
-            </div>
-
-            {/* Games grid */}
-            <div className="p-6 bg-gradient-to-br from-background to-muted/20">
-              <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
-                {combo.games.map((game, gameIndex) => (
-                  <GameCard key={gameIndex} game={game} />
-                ))}
-              </div>
-            </div>
-          </Card>
-        ))}
+            </Card>
+          )
+        })}
       </div>
 
-      {combos.length === 0 && (
+      {groups.length === 0 && (
         <Card className="p-12 text-center border-2">
           <div className="space-y-4">
             <div className="text-6xl">😔</div>
-            <p className="text-lg font-bold">No se encontraron combos</p>
-            <p className="text-sm text-muted-foreground font-mono">Intenta con otro presupuesto o filtro</p>
+            <p className="text-lg font-bold">No se encontraron grupos</p>
+            <p className="text-sm text-muted-foreground font-mono">Intenta con otro presupuesto</p>
           </div>
         </Card>
       )}

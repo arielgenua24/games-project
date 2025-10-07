@@ -1,9 +1,12 @@
 export interface Game {
   name: string
   price: number
+  normalPrice?: number
   discount: number
-  reviews: number
+  rating?: number
+  reviews?: number
   image: string
+  metacritic?: number
   appid?: number
 }
 

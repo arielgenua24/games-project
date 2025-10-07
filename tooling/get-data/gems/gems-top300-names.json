@@ -1,0 +1,1502 @@
+[
+  {
+    "name": "SteamWorld Dig 2",
+    "price": 1.19,
+    "steamRating": 95
+  },
+  {
+    "name": "The Last Campfire",
+    "price": 1.49,
+    "steamRating": 97
+  },
+  {
+    "name": "Ultimate Fishing Simulator",
+    "price": 0.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Zombie Army Trilogy",
+    "price": 4.49,
+    "steamRating": 85
+  },
+  {
+    "name": "Desperados III",
+    "price": 3.99,
+    "steamRating": 95
+  },
+  {
+    "name": "Dino D-Day",
+    "price": 0.99,
+    "steamRating": 88
+  },
+  {
+    "name": "Severed Steel",
+    "price": 2.49,
+    "steamRating": 95
+  },
+  {
+    "name": "Ultra Street Fighter IV",
+    "price": 3.89,
+    "steamRating": 89
+  },
+  {
+    "name": "Car Mechanic Simulator 2015",
+    "price": 1.99,
+    "steamRating": 89
+  },
+  {
+    "name": "SteamWorld Heist",
+    "price": 1.04,
+    "steamRating": 93
+  },
+  {
+    "name": "The Darkness II",
+    "price": 2.99,
+    "steamRating": 89
+  },
+  {
+    "name": "SteamWorld Dig",
+    "price": 0.89,
+    "steamRating": 93
+  },
+  {
+    "name": "Strange Brigade",
+    "price": 4.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Wavetale",
+    "price": 1.49,
+    "steamRating": 88
+  },
+  {
+    "name": "Bulletstorm: Full Clip Edition",
+    "price": 3.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Unrailed!",
+    "price": 2.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Stories Untold",
+    "price": 0.99,
+    "steamRating": 86
+  },
+  {
+    "name": "Yes, Your Grace",
+    "price": 2.99,
+    "steamRating": 86
+  },
+  {
+    "name": "In Sound Mind",
+    "price": 3.49,
+    "steamRating": 95
+  },
+  {
+    "name": "GOD EATER 3",
+    "price": 5.99,
+    "steamRating": 86
+  },
+  {
+    "name": "Iratus Lord of the Dead",
+    "price": 2.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Distance",
+    "price": 3.74,
+    "steamRating": 93
+  },
+  {
+    "name": "Company of Heroes",
+    "price": 3.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Dungeons 3",
+    "price": 5.99,
+    "steamRating": 92
+  },
+  {
+    "name": "Kings Bounty: Platinum",
+    "price": 2.99,
+    "steamRating": 91
+  },
+  {
+    "name": "Crazy Machines 3",
+    "price": 0.99,
+    "steamRating": 93
+  },
+  {
+    "name": "Two Point Campus",
+    "price": 2.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Zombie Army 4: Dead War",
+    "price": 4.99,
+    "steamRating": 86
+  },
+  {
+    "name": "Blood: Fresh Supply",
+    "price": 1.99,
+    "steamRating": 95
+  },
+  {
+    "name": "Evil Genius",
+    "price": 0.99,
+    "steamRating": 94
+  },
+  {
+    "name": "The Swapper",
+    "price": 2.24,
+    "steamRating": 93
+  },
+  {
+    "name": "Bridge Constructor Portal",
+    "price": 0.99,
+    "steamRating": 90
+  },
+  {
+    "name": "The Messenger",
+    "price": 3.99,
+    "steamRating": 92
+  },
+  {
+    "name": "Overcooked",
+    "price": 3.39,
+    "steamRating": 92
+  },
+  {
+    "name": "POSTAL Redux",
+    "price": 1.07,
+    "steamRating": 92
+  },
+  {
+    "name": "LEGO The Lord of the Rings",
+    "price": 3.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Haven",
+    "price": 2.49,
+    "steamRating": 90
+  },
+  {
+    "name": "Poly Bridge 2",
+    "price": 2.99,
+    "steamRating": 95
+  },
+  {
+    "name": "Fell Seal: Arbiter's Mark",
+    "price": 4.49,
+    "steamRating": 89
+  },
+  {
+    "name": "Dishonored: Death of the Outsider",
+    "price": 5.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Thronebreaker: The Witcher Tales",
+    "price": 3.99,
+    "steamRating": 87
+  },
+  {
+    "name": "RUINER",
+    "price": 3.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Sanctum 2",
+    "price": 2.99,
+    "steamRating": 92
+  },
+  {
+    "name": "Sherlock Holmes: Crimes and Punishments",
+    "price": 2.99,
+    "steamRating": 89
+  },
+  {
+    "name": "LEGO City Undercover",
+    "price": 2.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Aragami",
+    "price": 3.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Pathologic 2",
+    "price": 6.99,
+    "steamRating": 92
+  },
+  {
+    "name": "JoJos Bizarre Adventure: All-Star Battle R",
+    "price": 9.99,
+    "steamRating": 87
+  },
+  {
+    "name": "Say No! More",
+    "price": 1.04,
+    "steamRating": 90
+  },
+  {
+    "name": "Finding Paradise",
+    "price": 2.49,
+    "steamRating": 98
+  },
+  {
+    "name": "Tainted Grail: Conquest",
+    "price": 3.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Max Payne 2: The Fall of Max Payne",
+    "price": 2.49,
+    "steamRating": 94
+  },
+  {
+    "name": "Motorsport Manager",
+    "price": 4.99,
+    "steamRating": 90
+  },
+  {
+    "name": "The Vanishing of Ethan Carter",
+    "price": 3.99,
+    "steamRating": 86
+  },
+  {
+    "name": "FlatOut 2",
+    "price": 1.99,
+    "steamRating": 95
+  },
+  {
+    "name": "AER  Memories of Old",
+    "price": 1.49,
+    "steamRating": 87
+  },
+  {
+    "name": "Emily is Away Too",
+    "price": 0.99,
+    "steamRating": 93
+  },
+  {
+    "name": "Running with Rifles",
+    "price": 3.74,
+    "steamRating": 89
+  },
+  {
+    "name": "Monster Sanctuary",
+    "price": 4.99,
+    "steamRating": 93
+  },
+  {
+    "name": "Zero Escape: The Nonary Games",
+    "price": 5.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Goodbye Deponia",
+    "price": 1.99,
+    "steamRating": 89
+  },
+  {
+    "name": "POSTAL: Brain Damaged",
+    "price": 4.99,
+    "steamRating": 95
+  },
+  {
+    "name": "Ghost of a Tale",
+    "price": 1.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Rayman Legends",
+    "price": 5.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Sid Meier's Pirates!",
+    "price": 2.49,
+    "steamRating": 94
+  },
+  {
+    "name": "Pinstripe",
+    "price": 1.49,
+    "steamRating": 89
+  },
+  {
+    "name": "Bejeweled 3",
+    "price": 0.99,
+    "steamRating": 95
+  },
+  {
+    "name": "Supreme Commander 2",
+    "price": 3.24,
+    "steamRating": 86
+  },
+  {
+    "name": "Genital Jousting",
+    "price": 1.74,
+    "steamRating": 92
+  },
+  {
+    "name": "VVVVVV",
+    "price": 1.24,
+    "steamRating": 96
+  },
+  {
+    "name": "Men of War: Assault Squad",
+    "price": 0.99,
+    "steamRating": 88
+  },
+  {
+    "name": "The Night of the Rabbit Premium Edition",
+    "price": 2.49,
+    "steamRating": 89
+  },
+  {
+    "name": "Monster Prom 2: Monster Camp",
+    "price": 2.99,
+    "steamRating": 97
+  },
+  {
+    "name": "The Dark Eye: Chains of Satinav",
+    "price": 1.99,
+    "steamRating": 86
+  },
+  {
+    "name": "War For The Overworld",
+    "price": 5.99,
+    "steamRating": 86
+  },
+  {
+    "name": "Fury Unleashed",
+    "price": 1.99,
+    "steamRating": 86
+  },
+  {
+    "name": "Tails of Iron",
+    "price": 4.99,
+    "steamRating": 88
+  },
+  {
+    "name": "Grim Fandango Remastered",
+    "price": 2.99,
+    "steamRating": 88
+  },
+  {
+    "name": "LEGO Batman 2: DC Super Heroes",
+    "price": 3.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Dark Messiah of Might and Magic",
+    "price": 2.49,
+    "steamRating": 89
+  },
+  {
+    "name": "Cat Quest",
+    "price": 2.59,
+    "steamRating": 95
+  },
+  {
+    "name": "E.Y.E: Divine Cybermancy",
+    "price": 2.49,
+    "steamRating": 85
+  },
+  {
+    "name": "Manifold Garden",
+    "price": 4.99,
+    "steamRating": 95
+  },
+  {
+    "name": "Deceive Inc.",
+    "price": 3.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Ruined King: A League of Legends Story",
+    "price": 7.49,
+    "steamRating": 89
+  },
+  {
+    "name": "The Gunk",
+    "price": 1.74,
+    "steamRating": 85
+  },
+  {
+    "name": "Torchlight",
+    "price": 2.99,
+    "steamRating": 91
+  },
+  {
+    "name": "Hypnospace Outlaw",
+    "price": 4.99,
+    "steamRating": 96
+  },
+  {
+    "name": "OMNO",
+    "price": 1.89,
+    "steamRating": 91
+  },
+  {
+    "name": "STEINS;GATE",
+    "price": 8.99,
+    "steamRating": 95
+  },
+  {
+    "name": "Pathologic Classic HD",
+    "price": 1.29,
+    "steamRating": 87
+  },
+  {
+    "name": "Shadowrun: Dragonfall - Director's Cut",
+    "price": 3.74,
+    "steamRating": 90
+  },
+  {
+    "name": "Tannenberg",
+    "price": 3.99,
+    "steamRating": 86
+  },
+  {
+    "name": "Ken Follett's The Pillars of the Earth",
+    "price": 1.99,
+    "steamRating": 92
+  },
+  {
+    "name": "GOD EATER 2 Rage Burst",
+    "price": 4.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Eldritch",
+    "price": 1.49,
+    "steamRating": 88
+  },
+  {
+    "name": "Witch It",
+    "price": 2.99,
+    "steamRating": 92
+  },
+  {
+    "name": "Supraland",
+    "price": 5.99,
+    "steamRating": 95
+  },
+  {
+    "name": "Legend of Grimrock",
+    "price": 2.99,
+    "steamRating": 92
+  },
+  {
+    "name": "Anna's Quest",
+    "price": 1.99,
+    "steamRating": 87
+  },
+  {
+    "name": "Tank Mechanic Simulator",
+    "price": 3.59,
+    "steamRating": 89
+  },
+  {
+    "name": "LEGO DC Super-Villains",
+    "price": 5.99,
+    "steamRating": 91
+  },
+  {
+    "name": "Dropsy",
+    "price": 0.99,
+    "steamRating": 93
+  },
+  {
+    "name": "Hand of Fate",
+    "price": 3.99,
+    "steamRating": 88
+  },
+  {
+    "name": "Lost in Random",
+    "price": 4.49,
+    "steamRating": 89
+  },
+  {
+    "name": "Catherine Classic",
+    "price": 4.99,
+    "steamRating": 90
+  },
+  {
+    "name": "LEGO Star Wars III: The Clone Wars",
+    "price": 4.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Axiom Verge",
+    "price": 4.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Machinarium",
+    "price": 5.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Lakeview Cabin Collection",
+    "price": 0.99,
+    "steamRating": 94
+  },
+  {
+    "name": "The Red Strings Club",
+    "price": 2.99,
+    "steamRating": 91
+  },
+  {
+    "name": "LEGO Jurassic World",
+    "price": 3.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Book of Demons",
+    "price": 6.24,
+    "steamRating": 90
+  },
+  {
+    "name": "Forgotton Anne",
+    "price": 1.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Door Kickers",
+    "price": 4.99,
+    "steamRating": 93
+  },
+  {
+    "name": "SPORE Galactic Adventures",
+    "price": 4.99,
+    "steamRating": 91
+  },
+  {
+    "name": "Alba: A Wildlife Adventure",
+    "price": 3.39,
+    "steamRating": 97
+  },
+  {
+    "name": "Dream Daddy: A Dad Dating Simulator",
+    "price": 4.64,
+    "steamRating": 92
+  },
+  {
+    "name": "Biped",
+    "price": 1.49,
+    "steamRating": 90
+  },
+  {
+    "name": "Tom Clancy's Splinter Cell Chaos Theory",
+    "price": 2.49,
+    "steamRating": 92
+  },
+  {
+    "name": "Wall World",
+    "price": 1.6,
+    "steamRating": 89
+  },
+  {
+    "name": "Underrail",
+    "price": 4.49,
+    "steamRating": 87
+  },
+  {
+    "name": "Infested Planet",
+    "price": 1.94,
+    "steamRating": 94
+  },
+  {
+    "name": "Trine 4: The Nightmare Prince",
+    "price": 5.99,
+    "steamRating": 93
+  },
+  {
+    "name": "Bramble: The Mountain King",
+    "price": 5.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Civilization IV: Beyond the Sword",
+    "price": 5.99,
+    "steamRating": 96
+  },
+  {
+    "name": "Still Wakes the Deep",
+    "price": 11.89,
+    "steamRating": 89
+  },
+  {
+    "name": "Pikuniku",
+    "price": 3.24,
+    "steamRating": 95
+  },
+  {
+    "name": "Party Hard",
+    "price": 1.99,
+    "steamRating": 86
+  },
+  {
+    "name": "Judgment",
+    "price": 11.99,
+    "steamRating": 95
+  },
+  {
+    "name": "The Dark Eye: Memoria",
+    "price": 1.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Freedom Fighters",
+    "price": 1.49,
+    "steamRating": 94
+  },
+  {
+    "name": "NEO Scavenger",
+    "price": 3.74,
+    "steamRating": 89
+  },
+  {
+    "name": "SteamWorld Quest: Hand of Gilgamech",
+    "price": 2.24,
+    "steamRating": 87
+  },
+  {
+    "name": "Defense Grid: The Awakening",
+    "price": 2.49,
+    "steamRating": 96
+  },
+  {
+    "name": "Invisible Inc.",
+    "price": 4.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Overgrowth",
+    "price": 5.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Tomb Raider: Legend",
+    "price": 0.97,
+    "steamRating": 86
+  },
+  {
+    "name": "Gato Roboto",
+    "price": 1.19,
+    "steamRating": 94
+  },
+  {
+    "name": "GRIP: Combat Racing",
+    "price": 4.49,
+    "steamRating": 87
+  },
+  {
+    "name": "Thief II: The Metal Age",
+    "price": 0.97,
+    "steamRating": 94
+  },
+  {
+    "name": "Goat Simulator 3",
+    "price": 9.89,
+    "steamRating": 97
+  },
+  {
+    "name": "LEGO Batman 3: Beyond Gotham",
+    "price": 4.49,
+    "steamRating": 86
+  },
+  {
+    "name": "Agent A: A puzzle in disguise",
+    "price": 1.99,
+    "steamRating": 95
+  },
+  {
+    "name": "Like a Dragon Gaiden: The Man Who Erased His Name",
+    "price": 17.49,
+    "steamRating": 96
+  },
+  {
+    "name": "Down in Bermuda",
+    "price": 1.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Monaco: What's Yours Is Mine",
+    "price": 2.99,
+    "steamRating": 92
+  },
+  {
+    "name": "Reventure",
+    "price": 0.94,
+    "steamRating": 92
+  },
+  {
+    "name": "Kill It With Fire",
+    "price": 2.59,
+    "steamRating": 96
+  },
+  {
+    "name": "PACMAN Championship Edition DX",
+    "price": 2.49,
+    "steamRating": 95
+  },
+  {
+    "name": "Fable - The Lost Chapters",
+    "price": 3.29,
+    "steamRating": 90
+  },
+  {
+    "name": "Levelhead",
+    "price": 0.99,
+    "steamRating": 96
+  },
+  {
+    "name": "Ziggurat",
+    "price": 2.24,
+    "steamRating": 87
+  },
+  {
+    "name": "FIGHT KNIGHT",
+    "price": 1.59,
+    "steamRating": 91
+  },
+  {
+    "name": "LUFTRAUSERS",
+    "price": 1.99,
+    "steamRating": 91
+  },
+  {
+    "name": "MY HERO ONE'S JUSTICE 2",
+    "price": 4.79,
+    "steamRating": 88
+  },
+  {
+    "name": "Xenonauts",
+    "price": 4.99,
+    "steamRating": 86
+  },
+  {
+    "name": "Move or Die",
+    "price": 3.74,
+    "steamRating": 85
+  },
+  {
+    "name": "Neon Abyss",
+    "price": 4.99,
+    "steamRating": 86
+  },
+  {
+    "name": "Slash It 2",
+    "price": 1.99,
+    "steamRating": 88
+  },
+  {
+    "name": "Tangle Tower",
+    "price": 3.99,
+    "steamRating": 96
+  },
+  {
+    "name": "Levelhead: Platformer Maker",
+    "price": 0.99,
+    "steamRating": 96
+  },
+  {
+    "name": "Atomicrops",
+    "price": 2.99,
+    "steamRating": 93
+  },
+  {
+    "name": "Tropico 4",
+    "price": 5.99,
+    "steamRating": 91
+  },
+  {
+    "name": "Vanquish",
+    "price": 5.99,
+    "steamRating": 89
+  },
+  {
+    "name": "EDGE",
+    "price": 0.76,
+    "steamRating": 92
+  },
+  {
+    "name": "Pumpkin Jack",
+    "price": 5.99,
+    "steamRating": 92
+  },
+  {
+    "name": "Return to Monkey Island",
+    "price": 9.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Quern - Undying Thoughts",
+    "price": 4.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Project Warlock",
+    "price": 2.4,
+    "steamRating": 87
+  },
+  {
+    "name": "Roadwarden",
+    "price": 3.29,
+    "steamRating": 95
+  },
+  {
+    "name": "Serious Sam 2",
+    "price": 2.49,
+    "steamRating": 87
+  },
+  {
+    "name": "Curious Expedition",
+    "price": 1.49,
+    "steamRating": 86
+  },
+  {
+    "name": "Ape Out",
+    "price": 2.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Hammerwatch",
+    "price": 1.99,
+    "steamRating": 87
+  },
+  {
+    "name": "Beat Hazard",
+    "price": 2.99,
+    "steamRating": 95
+  },
+  {
+    "name": "Nidhogg",
+    "price": 3.49,
+    "steamRating": 91
+  },
+  {
+    "name": "Sable",
+    "price": 7.49,
+    "steamRating": 86
+  },
+  {
+    "name": "One Finger Death Punch 2",
+    "price": 1.99,
+    "steamRating": 96
+  },
+  {
+    "name": "Toki Tori 2",
+    "price": 0.89,
+    "steamRating": 87
+  },
+  {
+    "name": "Lost Judgment",
+    "price": 17.99,
+    "steamRating": 96
+  },
+  {
+    "name": "Toki Tori",
+    "price": 0.69,
+    "steamRating": 88
+  },
+  {
+    "name": "The Hex",
+    "price": 1.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Grow Home",
+    "price": 1.99,
+    "steamRating": 93
+  },
+  {
+    "name": "Turok",
+    "price": 3.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Pit People",
+    "price": 7.99,
+    "steamRating": 92
+  },
+  {
+    "name": "Fights in Tight Spaces",
+    "price": 4.99,
+    "steamRating": 92
+  },
+  {
+    "name": "Detention",
+    "price": 2.99,
+    "steamRating": 96
+  },
+  {
+    "name": "Frozen Synapse",
+    "price": 2.49,
+    "steamRating": 89
+  },
+  {
+    "name": "Roguebook",
+    "price": 3.74,
+    "steamRating": 85
+  },
+  {
+    "name": "Space Run",
+    "price": 0.74,
+    "steamRating": 86
+  },
+  {
+    "name": "Ion Fury",
+    "price": 9.99,
+    "steamRating": 93
+  },
+  {
+    "name": "Coromon",
+    "price": 4.99,
+    "steamRating": 86
+  },
+  {
+    "name": "Slash It",
+    "price": 1.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Expeditions: Rome",
+    "price": 11.24,
+    "steamRating": 87
+  },
+  {
+    "name": "Zombie Night Terror",
+    "price": 1.29,
+    "steamRating": 92
+  },
+  {
+    "name": "Cthulhu Saves the World",
+    "price": 0.59,
+    "steamRating": 92
+  },
+  {
+    "name": "Peggle Nights",
+    "price": 0.99,
+    "steamRating": 96
+  },
+  {
+    "name": "Lara Croft and the Guardian of Light",
+    "price": 1.49,
+    "steamRating": 92
+  },
+  {
+    "name": "Terra Nil",
+    "price": 9.99,
+    "steamRating": 86
+  },
+  {
+    "name": "Journey To The Savage Planet",
+    "price": 7.49,
+    "steamRating": 89
+  },
+  {
+    "name": "Thumper",
+    "price": 5.99,
+    "steamRating": 92
+  },
+  {
+    "name": "Inkbound",
+    "price": 7.49,
+    "steamRating": 87
+  },
+  {
+    "name": "Wytchwood",
+    "price": 4.99,
+    "steamRating": 93
+  },
+  {
+    "name": "Day of the Tentacle Remastered",
+    "price": 2.99,
+    "steamRating": 97
+  },
+  {
+    "name": "Do Not Feed the Monkeys",
+    "price": 2.39,
+    "steamRating": 91
+  },
+  {
+    "name": "The Textorcist: The Story of Ray Bibbia",
+    "price": 1.49,
+    "steamRating": 85
+  },
+  {
+    "name": ".Hack//G.U. Last Recode",
+    "price": 9.99,
+    "steamRating": 87
+  },
+  {
+    "name": "Return to Castle Wolfenstein",
+    "price": 1.99,
+    "steamRating": 91
+  },
+  {
+    "name": "Exo One",
+    "price": 5.09,
+    "steamRating": 90
+  },
+  {
+    "name": "Project Highrise",
+    "price": 3.99,
+    "steamRating": 85
+  },
+  {
+    "name": "killer7",
+    "price": 4.99,
+    "steamRating": 92
+  },
+  {
+    "name": "The Night of the Rabbit",
+    "price": 1.99,
+    "steamRating": 87
+  },
+  {
+    "name": "Sniper Elite: Nazi Zombie Army",
+    "price": 2.24,
+    "steamRating": 88
+  },
+  {
+    "name": "Overlord",
+    "price": 1.09,
+    "steamRating": 91
+  },
+  {
+    "name": "Deliver Us The Moon",
+    "price": 7.49,
+    "steamRating": 86
+  },
+  {
+    "name": "Have a Nice Death",
+    "price": 9.99,
+    "steamRating": 87
+  },
+  {
+    "name": "112 Operator",
+    "price": 4.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Battlezone 98 Redux",
+    "price": 2.49,
+    "steamRating": 91
+  },
+  {
+    "name": "Her Story",
+    "price": 4.99,
+    "steamRating": 88
+  },
+  {
+    "name": "Pentiment",
+    "price": 9.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Shenmue I and II",
+    "price": 5.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Sid Meier's Civilization IV",
+    "price": 3.99,
+    "steamRating": 92
+  },
+  {
+    "name": "KeyWe",
+    "price": 3.74,
+    "steamRating": 91
+  },
+  {
+    "name": "Lacuna  A Sci-Fi Noir Adventure",
+    "price": 3.19,
+    "steamRating": 91
+  },
+  {
+    "name": "One Step From Eden",
+    "price": 7.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Anomaly: Warzone Earth",
+    "price": 0.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Sanctum",
+    "price": 1.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Planet of Lana",
+    "price": 5.99,
+    "steamRating": 93
+  },
+  {
+    "name": "Monster Energy Supercross - The Official Videogame 3",
+    "price": 2.49,
+    "steamRating": 88
+  },
+  {
+    "name": "Huntdown",
+    "price": 3.99,
+    "steamRating": 94
+  },
+  {
+    "name": "LEGO The Incredibles",
+    "price": 3.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Like a Dragon: Ishin!",
+    "price": 14.99,
+    "steamRating": 87
+  },
+  {
+    "name": "Owlboy",
+    "price": 4.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Divine Divinity",
+    "price": 0.89,
+    "steamRating": 85
+  },
+  {
+    "name": "Battle Chasers: Nightwar",
+    "price": 7.49,
+    "steamRating": 85
+  },
+  {
+    "name": "Trover Saves the Universe",
+    "price": 7.49,
+    "steamRating": 90
+  },
+  {
+    "name": "Warpips",
+    "price": 2.54,
+    "steamRating": 89
+  },
+  {
+    "name": "Journey of a Roach",
+    "price": 1.04,
+    "steamRating": 89
+  },
+  {
+    "name": "Hob",
+    "price": 3.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Blood West",
+    "price": 8.49,
+    "steamRating": 89
+  },
+  {
+    "name": "Warhammer 40,000: Battlesector",
+    "price": 11.99,
+    "steamRating": 87
+  },
+  {
+    "name": "TowerFall Ascension",
+    "price": 2.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Yoku's Island Express",
+    "price": 3.99,
+    "steamRating": 96
+  },
+  {
+    "name": "Wargame: Airland Battle",
+    "price": 4.99,
+    "steamRating": 86
+  },
+  {
+    "name": "The Secret of Monkey Island: Special Edition",
+    "price": 3.49,
+    "steamRating": 95
+  },
+  {
+    "name": "Mini Ninjas",
+    "price": 1.49,
+    "steamRating": 88
+  },
+  {
+    "name": "DEFCON",
+    "price": 3.59,
+    "steamRating": 88
+  },
+  {
+    "name": "Nexus - The Jupiter Incident",
+    "price": 0.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Planescape: Torment Enhanced Edition",
+    "price": 5.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Epistory - Typing Chronicles",
+    "price": 3.74,
+    "steamRating": 95
+  },
+  {
+    "name": "Kaze and the Wild Masks",
+    "price": 2.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Singularity",
+    "price": 9.89,
+    "steamRating": 91
+  },
+  {
+    "name": "Cube Runner",
+    "price": 1.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Endling - Extinction is Forever",
+    "price": 4.49,
+    "steamRating": 94
+  },
+  {
+    "name": "Broken Sword 5 - the Serpent's Curse",
+    "price": 4.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Void Bastards",
+    "price": 8.99,
+    "steamRating": 87
+  },
+  {
+    "name": "Chained Echoes",
+    "price": 12.49,
+    "steamRating": 90
+  },
+  {
+    "name": "Kathy Rain",
+    "price": 1.99,
+    "steamRating": 93
+  },
+  {
+    "name": "System Shock: Enhanced Edition",
+    "price": 1.99,
+    "steamRating": 91
+  },
+  {
+    "name": "The Banner Saga 2",
+    "price": 4.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Marlow Briggs and the Mask of Death",
+    "price": 0.99,
+    "steamRating": 90
+  },
+  {
+    "name": "En Garde!",
+    "price": 4.99,
+    "steamRating": 92
+  },
+  {
+    "name": "Rock of Ages",
+    "price": 1.99,
+    "steamRating": 91
+  },
+  {
+    "name": "The Pedestrian",
+    "price": 5.99,
+    "steamRating": 96
+  },
+  {
+    "name": "Tacoma",
+    "price": 4.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Tormented Souls",
+    "price": 4.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Rayman Origins",
+    "price": 5.99,
+    "steamRating": 93
+  },
+  {
+    "name": "The Dark Pictures Anthology: House of Ashes",
+    "price": 9.89,
+    "steamRating": 91
+  },
+  {
+    "name": "Original War",
+    "price": 1.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Not Tonight",
+    "price": 2.99,
+    "steamRating": 87
+  },
+  {
+    "name": "Darkest Hour: A Hearts of Iron Game",
+    "price": 1.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Minit",
+    "price": 1.99,
+    "steamRating": 91
+  },
+  {
+    "name": "Overlord II",
+    "price": 1.99,
+    "steamRating": 85
+  },
+  {
+    "name": "Fobia - St. Dinfna Hotel",
+    "price": 4.49,
+    "steamRating": 85
+  },
+  {
+    "name": "Call of the Sea",
+    "price": 4.99,
+    "steamRating": 87
+  },
+  {
+    "name": "Thea: The Awakening",
+    "price": 4.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Patch Quest",
+    "price": 3.74,
+    "steamRating": 94
+  },
+  {
+    "name": "King's Bounty: Crossworlds",
+    "price": 2.24,
+    "steamRating": 92
+  },
+  {
+    "name": "Day of Defeat",
+    "price": 1.24,
+    "steamRating": 88
+  },
+  {
+    "name": "Laika: Aged Through Blood",
+    "price": 6.99,
+    "steamRating": 93
+  },
+  {
+    "name": "The Inner World",
+    "price": 1.49,
+    "steamRating": 88
+  },
+  {
+    "name": "Going Under",
+    "price": 4.99,
+    "steamRating": 93
+  },
+  {
+    "name": "Hidden Folks",
+    "price": 5.99,
+    "steamRating": 96
+  },
+  {
+    "name": "My Brother Rabbit",
+    "price": 2.99,
+    "steamRating": 96
+  },
+  {
+    "name": "Tiny and Big: Grandpas Leftovers",
+    "price": 2.39,
+    "steamRating": 91
+  },
+  {
+    "name": "Primordia",
+    "price": 2.99,
+    "steamRating": 97
+  },
+  {
+    "name": "Tropico 3",
+    "price": 1.99,
+    "steamRating": 90
+  },
+  {
+    "name": "Race the Sun",
+    "price": 2.49,
+    "steamRating": 94
+  },
+  {
+    "name": "The Sexy Brutale",
+    "price": 4.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Frozen Synapse: Complete Pack",
+    "price": 3.49,
+    "steamRating": 89
+  },
+  {
+    "name": "Star Wars Jedi Knight II: Jedi Outcast",
+    "price": 3.49,
+    "steamRating": 91
+  },
+  {
+    "name": "Lords of the Realm II",
+    "price": 0.59,
+    "steamRating": 96
+  },
+  {
+    "name": "Men of War",
+    "price": 0.74,
+    "steamRating": 86
+  },
+  {
+    "name": "Apotheon",
+    "price": 3.74,
+    "steamRating": 90
+  },
+  {
+    "name": "Overload",
+    "price": 5.99,
+    "steamRating": 94
+  },
+  {
+    "name": "Shin Megami Tensei V: Vengeance",
+    "price": 26.99,
+    "steamRating": 95
+  },
+  {
+    "name": "Frozen Synapse: Soundtrack Edition",
+    "price": 2.99,
+    "steamRating": 89
+  },
+  {
+    "name": "Valfaris",
+    "price": 4.99,
+    "steamRating": 86
+  },
+  {
+    "name": "Company of Heroes: Tales of Valor",
+    "price": 3.99,
+    "steamRating": 92
+  }
+]

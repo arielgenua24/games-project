@@ -1,0 +1,100 @@
+{
+  "TIER $10": [
+    {
+      "group_id": 1,
+      "group_name": "Blockbuster AAA por Centavos",
+      "games": [
+        "Dishonored: Death of the Outsider",
+        "Desperados III"
+      ]
+    },
+    {
+      "group_id": 2,
+      "group_name": "Joyas Indie Escondidas",
+      "games": [
+        "Hypnospace Outlaw",
+        "Primordia",
+        "VVVVVV",
+        "Peggle Nights"
+      ]
+    },
+    {
+      "group_id": 3,
+      "group_name": "Mix Definitivo de Géneros",
+      "games": [
+        "Company of Heroes",
+        "Monster Sanctuary",
+        "Bejeweled 3"
+      ]
+    }
+  ],
+  "TIER $15": [
+    {
+      "group_id": 1,
+      "group_name": "AAA Modernos que Pegan Fuerte",
+      "games": [
+        "Desperados III",
+        "Zombie Army Trilogy",
+        "The Darkness II",
+        "Two Point Campus"
+      ]
+    },
+    {
+      "group_id": 2,
+      "group_name": "Indies Famosos y Queridos",
+      "games": [
+        "Axiom Verge",
+        "Machinarium",
+        "Finding Paradise",
+        "VVVVVV"
+      ]
+    },
+    {
+      "group_id": 3,
+      "group_name": "Clásicos que Todo el Mundo Conoce",
+      "games": [
+        "Rayman Origins",
+        "Star Wars Jedi Knight II: Jedi Outcast",
+        "Tomb Raider: Legend",
+        "Fable - The Lost Chapters",
+        "Peggle Nights"
+      ]
+    }
+  ],
+  "TIER $30": [
+    {
+      "group_id": 1,
+      "group_name": "Triple AAA Imparable",
+      "games": [
+        "Judgment",
+        "Still Wakes the Deep",
+        "Rayman Legends"
+      ]
+    },
+    {
+      "group_id": 2,
+      "group_name": "Tesoros Indie Perfectos",
+      "games": [
+        "Hypnospace Outlaw",
+        "Yoku's Island Express",
+        "Hidden Folks",
+        "The Pedestrian",
+        "Finding Paradise",
+        "Primordia",
+        "Alba: A Wildlife Adventure"
+      ]
+    },
+    {
+      "group_id": 3,
+      "group_name": "El Arsenal Definitivo",
+      "games": [
+        "Planescape: Torment Enhanced Edition",
+        "Monster Sanctuary",
+        "Zero Escape: The Nonary Games",
+        "Desperados III",
+        "Civilization IV: Beyond the Sword",
+        "Poly Bridge 2"
+      ]
+    }
+  ]
+}

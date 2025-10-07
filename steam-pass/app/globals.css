@@ -211,3 +211,19 @@
   pointer-events: none;
   animation: grain 8s steps(10) infinite;
 }
+
+/* Floating animation for game images */
+@keyframes floatX {
+  0%, 100% {
+    transform: translateX(0) translateY(0);
+  }
+  25% {
+    transform: translateX(-20px) translateY(-10px);
+  }
+  50% {
+    transform: translateX(20px) translateY(10px);
+  }
+  75% {
+    transform: translateX(-15px) translateY(5px);
+  }
+}

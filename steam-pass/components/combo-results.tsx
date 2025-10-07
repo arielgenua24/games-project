@@ -3,7 +3,7 @@
 import { useEffect, useState } from "react"
 import { Button } from "@/components/ui/button"
 import { Card } from "@/components/ui/card"
-import { ArrowLeft, Copy, Share2, Filter } from "lucide-react"
+import { ArrowLeft, Copy, Share2 } from "lucide-react"
 import { GameCard } from "@/components/game-card"
 import type { GameCombo } from "@/lib/types"
 import tiersData from "@/lib/data.json"
@@ -14,11 +14,10 @@ interface ComboResultsProps {
   onBack: () => void
 }
 
-type FilterType = "balanced" | "rating" | "count"
 
 export function ComboResults({ budget, isLoading, onBack }: ComboResultsProps) {
   const [groups, setGroups] = useState<any[]>([])
-  const [activeFilter, setActiveFilter] = useState<FilterType>("balanced")
+  const [copiedGroupId, setCopiedGroupId] = useState<number | null>(null)
 
   useEffect(() => {
     if (!isLoading) {
@@ -30,7 +29,6 @@ export function ComboResults({ budget, isLoading, onBack }: ComboResultsProps) {
         tierKey = "TIER $15"
       }
 
-      console.log("[v0] Loading tier:", tierKey, "for budget:", budget)
       const tierGroups = (tiersData as any)[tierKey] || []
       setGroups(tierGroups)
     }
@@ -52,8 +50,11 @@ export function ComboResults({ budget, isLoading, onBack }: ComboResultsProps) {
               />
             </div>
             <div className="space-y-2">
-              <p className="text-lg font-bold text-primary">CALCULANDO COMBOS</p>
-              <p className="text-sm text-muted-foreground font-mono">Optimizando valor y descuentos...</p>
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded border-2 border-primary/30 bg-primary/5">
+                <div className="w-2 h-2 bg-primary animate-pulse" />
+                <span className="font-mono text-xs font-bold tracking-wider text-primary">CARGANDO TU SELECCIÓN</span>
+              </div>
+              <p className="text-sm text-muted-foreground font-mono">Preparando los mejores juegos...</p>
             </div>
           </div>
         </div>
@@ -88,33 +89,6 @@ export function ComboResults({ budget, isLoading, onBack }: ComboResultsProps) {
               </div>
             </div>
 
-            <div className="flex flex-wrap items-center gap-3">
-              <div className="flex items-center gap-2 text-xs font-mono text-muted-foreground">
-                <Filter className="w-4 h-4" />
-                <span>FILTRAR:</span>
-              </div>
-
-              {[
-                { id: "balanced" as FilterType, label: "BALANCEADO", icon: "⚖️" },
-                { id: "rating" as FilterType, label: "MEJOR RATING", icon: "⭐" },
-                { id: "count" as FilterType, label: "MÁS JUEGOS", icon: "🎮" },
-              ].map((filter) => (
-                <Button
-                  key={filter.id}
-                  variant={activeFilter === filter.id ? "default" : "outline"}
-                  size="sm"
-                  onClick={() => setActiveFilter(filter.id)}
-                  className={`font-mono text-xs font-bold border-2 ${
-                    activeFilter === filter.id
-                      ? "bg-primary text-primary-foreground border-primary"
-                      : "border-border hover:border-primary/50"
-                  }`}
-                >
-                  <span className="mr-1">{filter.icon}</span>
-                  {filter.label}
-                </Button>
-              ))}
-            </div>
           </div>
         </Card>
       </div>
@@ -163,18 +137,61 @@ export function ComboResults({ budget, isLoading, onBack }: ComboResultsProps) {
                     <Button
                       variant="outline"
                       size="sm"
-                      onClick={() => {
+                      onClick={async () => {
                         const text = group.games.map((game: any) => 
                           `${game.title} - $${game.salePrice} (${game.savings}% OFF)`
                         ).join("\n") + `\n\nTotal: $${totalPrice.toFixed(2)}`
-                        navigator.clipboard.writeText(text)
+                        
+                        try {
+                          await navigator.clipboard.writeText(text)
+                          setCopiedGroupId(group.group_id)
+                          setTimeout(() => setCopiedGroupId(null), 2000)
+                        } catch (err) {
+                          console.error('Error al copiar:', err)
+                        }
                       }}
-                      className="gap-2 border-2 font-bold"
+                      className={`gap-2 border-2 font-bold transition-all ${
+                        copiedGroupId === group.group_id 
+                          ? 'bg-primary text-primary-foreground border-primary' 
+                          : ''
+                      }`}
                     >
                       <Copy className="w-4 h-4" />
-                      COPIAR
+                      {copiedGroupId === group.group_id ? '✓ COPIADO' : 'COPIAR'}
                     </Button>
-                    <Button variant="outline" size="sm" className="gap-2 border-2 font-bold bg-transparent">
+                    <Button 
+                      variant="outline" 
+                      size="sm" 
+                      className="gap-2 border-2 font-bold bg-transparent"
+                      onClick={async () => {
+                        const text = `${group.group_name}\n\n${group.games.map((game: any) => 
+                          `${game.title} - $${game.salePrice} (${game.savings}% OFF)`
+                        ).join("\n")}\n\nTotal: $${totalPrice.toFixed(2)}`
+                        
+                        // Intentar usar Web Share API si está disponible
+                        if (navigator.share) {
+                          try {
+                            await navigator.share({
+                              title: `${group.group_name} - Steam Pass`,
+                              text: text,
+                            })
+                          } catch (err) {
+                            if ((err as Error).name !== 'AbortError') {
+                              console.error('Error al compartir:', err)
+                            }
+                          }
+                        } else {
+                          // Fallback: copiar al portapapeles
+                          try {
+                            await navigator.clipboard.writeText(text)
+                            setCopiedGroupId(group.group_id)
+                            setTimeout(() => setCopiedGroupId(null), 2000)
+                          } catch (err) {
+                            console.error('Error al copiar:', err)
+                          }
+                        }
+                      }}
+                    >
                       <Share2 className="w-4 h-4" />
                       COMPARTIR
                     </Button>
